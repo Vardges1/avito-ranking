@@ -1,0 +1,10 @@
+data/
+work/
+models/
+models_valid/
+.venv/
+__pycache__/
+*.csv
+*.csv.gz
+submission-top10.txt
+.DS_Store
